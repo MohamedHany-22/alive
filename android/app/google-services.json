@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "736014101756",
+    "project_id": "assignmentwork1",
+    "storage_bucket": "assignmentwork1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:736014101756:android:a89bac2d4ffa67cd7dbb79",
+        "android_client_info": {
+          "package_name": "com.assignmentwork1.assignmentwork1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "736014101756-ae5lca3cigfd1t1532tigc40m1mi915n.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.assignmentwork1.assignmentwork1",
+            "certificate_hash": "f2d800cdf3dde3c9381fd11aa750575ffefdf48b"
+          }
+        },
+        {
+          "client_id": "736014101756-rpgtgcloaep2n0osoimihggriirj165p.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARp87LM4SeHFJk2BuVEHsc1nKaR0Wfkvo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "736014101756-rpgtgcloaep2n0osoimihggriirj165p.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "736014101756-oe4bopvb5f0gk7bnjgavs06d78i1604b.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.assignmentwork1.assignmentwork1"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
